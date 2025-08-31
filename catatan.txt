@@ -1,0 +1,6 @@
+FTP user profile
+User: opikstudio
+Password: !OpikOnk123
+Database user profile
+User: tiktokshop
+Password: !OpikOnk123
